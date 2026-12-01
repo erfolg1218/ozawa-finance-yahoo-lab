@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-18 12:22 JST",
-  "data_through": "2026-10",
+  "generated_at": "2026-12-02 01:13 JST",
+  "data_through": "2026-11",
   "available": [
     "7203",
     "6758",
@@ -14,5 +14,6 @@
     "7974"
   ],
   "failed": [],
-  "stale": []
+  "stale": [],
+  "carried_over": []
 }
